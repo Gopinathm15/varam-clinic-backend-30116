@@ -1,0 +1,42 @@
+functionsDirectory = "/Users/gm/Downloads/Clinic_Project/clinic-backend/netlify/functions"
+functionsDirectoryOrigin = "config"
+redirectsOrigin = "config"
+plugins = []
+headers = []
+
+[build]
+publish = "/Users/gm/Downloads/Clinic_Project/clinic-backend/public"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "pip3 install -r requirements.txt -t .netlify/python-dependencies"
+functions = "/Users/gm/Downloads/Clinic_Project/clinic-backend/netlify/functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[functions]
+
+  [functions."*"]
+
+[[redirects]]
+from = "/api/*"
+to = "/.netlify/functions/api/:splat"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
